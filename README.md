@@ -17,7 +17,7 @@
 
   <!-- Social Links -->
   <p align="center">
-    <a href="mailto:your.email@example.com" target="_blank">
+    <a href="mailto:krishdeepsingh7068@gmail.com" target="_blank">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
     </a>
     &nbsp;
@@ -25,7 +25,31 @@
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
   </p>
+
+  <!-- Profile Stats Badges -->
+  <p align="center">
+    <a href="https://github.com/Krish-Madahar">
+      <img src="https://komarev.com/api/badge/?username=Krish-Madahar&style=flat-square&color=60A5FA&label=Profile+Views" alt="Profile Views" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/Krish-Madahar?tab=followers">
+      <img src="https://img.shields.io/github/followers/Krish-Madahar?style=flat-square&color=60A5FA&label=Followers" alt="Followers" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/Krish-Madahar?tab=repositories">
+      <img src="https://img.shields.io/github/stars/Krish-Madahar?style=flat-square&color=60A5FA&label=Stars" alt="Stars" />
+    </a>
+  </p>
 </div>
+
+<br/>
+
+<!-- GitHub Trophies -->
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=Krish-Madahar&theme=tokyonight&column=7&no-bg=true" alt="GitHub Trophies" />
+  </a>
+</p>
 
 <hr/>
 
@@ -100,6 +124,12 @@ A collaborative, TypeScript-based platform designed to track movies and TV shows
     <td colspan="2" align="center" valign="top">
       <br/>
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=Krish-Madahar&theme=tokyonight&hide_border=true" width="100%" alt="Krish's Streak Stats" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <br/>
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Krish-Madahar&theme=tokyo-night&hide_border=true&bg_color=1a1b27" width="100%" alt="Krish's Activity Graph" />
     </td>
   </tr>
 </table>
