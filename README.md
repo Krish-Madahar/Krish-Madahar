@@ -26,31 +26,6 @@
     </a>
   </p>
 
-  <!-- Profile Stats Badges -->
-  <p align="center">
-    <a href="https://github.com/Krish-Madahar">
-      <img src="https://komarev.com/api/badge/?username=Krish-Madahar&style=flat-square&color=60A5FA&label=Profile+Views" alt="Profile Views" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/Krish-Madahar?tab=followers">
-      <img src="https://img.shields.io/github/followers/Krish-Madahar?style=flat-square&color=60A5FA&label=Followers" alt="Followers" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/Krish-Madahar?tab=repositories">
-      <img src="https://img.shields.io/github/stars/Krish-Madahar?style=flat-square&color=60A5FA&label=Stars" alt="Stars" />
-    </a>
-  </p>
-</div>
-
-<br/>
-
-<!-- GitHub Trophies -->
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Krish-Madahar&theme=tokyonight&column=7&no-bg=true" alt="GitHub Trophies" />
-  </a>
-</p>
-
 <hr/>
 
 ## 💫 About Me
